@@ -1,0 +1,38 @@
+# 
+# GET http://localhost:3000
+
+
+
+
+# POST http://localhost:3000/auth/register
+# Content-Type: application/json
+
+# {
+#   "userName": "anasdasdtonius@gmail.com", 
+#   "password": "aasd11dd"
+# }
+# /////
+
+# POST http://localhost:3000/auth/login
+# Content-Type: application/json
+
+# {
+#   "userName": "anasdtonius@gmail.com", 
+#   "password": "aasd11dd"
+# }
+
+
+
+GET http://localhost:3000/todos
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzgxMTE1NDQ4LCJleHAiOjE3ODEyMDE4NDh9.yXxhHS-CKhMoP5D5oEkAOLJbsnLm2_118D1_c99liLg
+
+
+
+
+# POST http://localhost:3000/todos
+# Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiaWF0IjoxNzgxMTE0NTI3LCJleHAiOjE3ODEyMDA5Mjd9.tQYnHaqxkEUfNdiSO6eP5XlWYssKOxCHnq_VkXr0JPI
+# Content-Type: application/json
+
+# {
+# "task":"dsfdfsdfsdfsd"
+# }
